@@ -1,0 +1,30 @@
+
+header nav#contacto {
+    display: flex;
+    order: 1;
+    flex-basis: 100%;
+}
+header nav#sociales {
+    order: 2
+}
+header figure {
+    flex-basis: 30%;
+}
+
+header h1 {
+    flex-basis: 70%;
+}
+
+header i#menu {
+    display: none ;
+}
+
+header nav#secciones {
+    flex-direction: row-reverse;
+}
+header nav#secciones a:last-child {
+    display: flex;
+}
+header nav#secciones a {
+    flex-basis: 20%;
+}
