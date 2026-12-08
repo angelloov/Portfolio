@@ -27,4 +27,19 @@ header nav#secciones a:last-child {
 }
 header nav#secciones a {
     flex-basis: 20%;
+    flex-direction: column-reverse;
+}
+header nav#secciones a i{
+    display: flex;
+}
+
+/* flex-conteiners */
+main section {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+/* flex-items */
+main section article {
+    flex-basis: 48%;
 }

@@ -6,3 +6,10 @@ header nav#sociales {
 header nav#contacto {
     flex-basis: 50%;
 }
+
+
+
+
+main section article {
+    flex-basis: 32.5%;
+}
