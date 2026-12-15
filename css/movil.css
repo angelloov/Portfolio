@@ -10,47 +10,94 @@ header {
     flex-wrap: wrap;
     color: white;
     background-color: black;
+    margin-left: 10px;
+    margin-right: 10px;
+    /* border: 1px  solid rgb(255, 0, 0); */
 }
 
 header nav{
-    border: 1px solid black;
     padding: 10px;
 }
 
 header nav#sociales {
-    color: black;
-    background-color: white;
+    display: flex;
     flex-basis: 100%;
     order: 2;;
+    color: black;
+    background-color: white;
+    padding-bottom: 20px;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 5px;
+}
+
+header nav#sociales a{
+    border-radius: 10%;
+    border: 2px solid black;
+    padding: 3px;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+header nav#sociales a i{
+    font-size:150%;
 }
 
 header nav#contacto {
-    background-color: white;
-    color: black;
     display: none;
     order:1;
+    color: black;
+    background-color: white;
 }
-header figure {
-    border: 1px solid black;
-    padding: 10px;
-    flex-basis: 10%;
+
+header nav#contacto a{
+    text-decoration: none;
+    color: black;
+}
+
+header div#logo{
+    display: flex;
+    /* border: 1px solid purple; */
     order: 3;
+    flex-basis: 90%;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
 }
-header h1 {
-    border: 1px solid black;
-    padding: 10px;
-    flex-basis: 80%;
-    order:4;
+
+header div#logo figure {
+    /* border: 1px solid rgb(255, 255, 255); */
+    flex-basis: 20%;
+    text-align: center;
+    height: 100%;
+    margin-left: 15px;
 }
+
+header div#logo figure img{
+    width: 100%;
+}
+
+header div#logo h1 {
+    /* border: 1px solid rgb(255, 255, 255); */
+    flex-basis: 90%;
+    padding-left: 10px;
+    font-size: 175%;
+}
+
 header i#menu {
     display: flex;
-    border: 1px solid black;
-    padding: 10px;
+    /* border: 1px solid rgb(255, 255, 255); */
     flex-basis: 10%;
-    order:5;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 10px;
+    font-size: 150%;
+    order:4;
 }
+
 header nav#secciones {
-    border: 1px solid black;
+    background-color: black;
+    /* border: 1px solid rgb(255, 255, 255); */
     padding: 10px;
     flex-basis: 100%;
     order:6;
@@ -58,6 +105,7 @@ header nav#secciones {
     flex-direction: column;
 
 }
+
 header nav#secciones a {
     color: white;
     border: 1px solid white;
@@ -68,57 +116,65 @@ header nav#secciones a {
     flex-direction: row;
 }
 
-main {
-    padding: 10px;
-}
-header nav#secciones a span{
-
-}
-header nav#secciones a i{
-    display: none;
-}
-
 header nav#secciones a:last-child {
     display: none;
 }
 
-main section {
-    display: flex;
-    flex-wrap: nowrap;
-    justify-content: flex-start;
+header nav#secciones a i{
+    display: none;
+}   
+
+main header{
+    background-color: orange;
     flex-direction: column;
-    border: 0px solid red;
-    gap: 5px;
 }
-main section article {
+
+main header nav{
+    flex-basis: 50%;
+    /* border: 1px solid black; */
+}
+
+
+main header nav a:hover{
+    color: blue;
+}
+
+main section{
     display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    border: 1px solid black;
-    border-radius: 10px;    
+    flex-wrap: wrap;
+}
+
+main section article{
+    display: flex;
+    margin: 10px;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 2%;
     box-shadow: 5px 3px;
-    /* flex-basis: 200px; */
-    /* no recuerdo si hay un atributo flex para especificar la dimension del eje secundario */
-    /* width: 500px;  */
+    flex-basis: 100%;
+}
+
+main section article div.texto{
+    order: 2;
+    flex-basis: 85%;
+}
+
+main section article#servicios div.texto h3{
+    color: blue;
+    font-size: 150%;
+}
+
+main section article div.texto p{
+    text-indent: 20px;
 }
 
 main section article figure{
-    height: 100px;
-    padding: 3px;
+    flex-basis: 14%;
+    order: 1;
 }
-main section article figure img {
-    height: 100%;
-    border: 0px solid red;
+
+main section article figure img{
+    width: 100%;
 }
-main section article div.texto {
-    padding: 5px;
-}
-main section article .texto h2 {
-    color: blue;
-    font-weight:300;
-}
-main section article .texto p {
-    text-indent: .5cm;
-    text-align: justify;
-    line-height: 1.3;
-}
+
+
