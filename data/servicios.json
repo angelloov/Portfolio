@@ -1,0 +1,144 @@
+
+[
+  {
+    "id": 1,
+    "nombre": "Ciberseguridad empresarial",
+    "areas": ["Ciberseguridad", "Auditoría"],
+    "descripcion": "Protección de sistemas, redes y datos empresariales frente a amenazas y vulnerabilidades.",
+    "imagen": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 2,
+    "nombre": "Inteligencia artificial",
+    "areas": ["IA", "Automatización"],
+    "descripcion": "Implementación de soluciones inteligentes para optimizar procesos empresariales.",
+    "imagen": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 3,
+    "nombre": "Diseño web profesional",
+    "areas": ["Diseño web", "UX/UI"],
+    "descripcion": "Diseño de páginas web modernas, atractivas y adaptadas a dispositivos móviles.",
+    "imagen": "https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 4,
+    "nombre": "Desarrollo de aplicaciones móviles",
+    "areas": ["Desarrollo", "Apps móviles"],
+    "descripcion": "Creación de aplicaciones móviles para Android e iOS.",
+    "imagen": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 5,
+    "nombre": "Desarrollo de software",
+    "areas": ["Programación", "Software"],
+    "descripcion": "Desarrollo de soluciones de software personalizadas para empresas.",
+    "imagen": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 6,
+    "nombre": "Marketing digital",
+    "areas": ["Marketing", "Publicidad"],
+    "descripcion": "Estrategias digitales para aumentar la visibilidad y captar clientes.",
+    "imagen": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 7,
+    "nombre": "SEO y posicionamiento web",
+    "areas": ["Marketing", "SEO"],
+    "descripcion": "Optimización de páginas web para mejorar su posicionamiento en buscadores.",
+    "imagen": "https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 8,
+    "nombre": "Cloud Computing",
+    "areas": ["Cloud", "Infraestructura"],
+    "descripcion": "Migración y administración de infraestructuras y servicios en la nube.",
+    "imagen": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 9,
+    "nombre": "Análisis de datos",
+    "areas": ["Big Data", "Analítica"],
+    "descripcion": "Análisis y visualización de datos para obtener información estratégica.",
+    "imagen": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 10,
+    "nombre": "Automatización de procesos",
+    "areas": ["IA", "Automatización"],
+    "descripcion": "Automatización de tareas mediante herramientas digitales e integraciones.",
+    "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 11,
+    "nombre": "Diseño gráfico y branding",
+    "areas": ["Diseño", "Branding"],
+    "descripcion": "Creación de identidades visuales, logotipos y recursos gráficos.",
+    "imagen": "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 12,
+    "nombre": "Comercio electrónico",
+    "areas": ["Desarrollo web", "E-commerce"],
+    "descripcion": "Creación de tiendas online con pasarelas de pago y gestión de pedidos.",
+    "imagen": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 13,
+    "nombre": "Consultoría tecnológica",
+    "areas": ["Consultoría", "Tecnología"],
+    "descripcion": "Asesoramiento para incorporar tecnologías y mejorar infraestructuras empresariales.",
+    "imagen": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 14,
+    "nombre": "Chatbots inteligentes",
+    "areas": ["IA", "Atención al cliente"],
+    "descripcion": "Desarrollo de asistentes virtuales para automatizar la atención al cliente.",
+    "imagen": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 15,
+    "nombre": "Administración de redes",
+    "areas": ["Redes", "Infraestructura"],
+    "descripcion": "Configuración, mantenimiento y monitorización de redes informáticas.",
+    "imagen": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 16,
+    "nombre": "Producción audiovisual",
+    "areas": ["Diseño", "Audiovisual"],
+    "descripcion": "Producción y edición de vídeos corporativos y contenido multimedia.",
+    "imagen": "https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 17,
+    "nombre": "Realidad virtual y aumentada",
+    "areas": ["Innovación", "Realidad virtual"],
+    "descripcion": "Desarrollo de experiencias inmersivas con tecnologías VR y AR.",
+    "imagen": "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 18,
+    "nombre": "Mantenimiento informático",
+    "areas": ["Soporte técnico", "Hardware"],
+    "descripcion": "Mantenimiento preventivo y correctivo de equipos y sistemas informáticos.",
+    "imagen": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 19,
+    "nombre": "Formación tecnológica",
+    "areas": ["Educación", "Tecnología"],
+    "descripcion": "Formación especializada en programación, inteligencia artificial y ciberseguridad.",
+    "imagen": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 20,
+    "nombre": "Blockchain y Web3",
+    "areas": ["Blockchain", "Innovación"],
+    "descripcion": "Desarrollo de soluciones descentralizadas y contratos inteligentes.",
+    "imagen": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=1200&q=80"
+  }
+]
+
